@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "brand": "Aquafina",
+    "capacity": "500ml",
+    "material": "Plastic",
+    "price": 1.5,
+    "weight": "20g",
+    "shelfLife": "12 months",
+    "canHoldHotWater": false,
+    "canHoldColdWater": true,
+    "image": "https://example.com/images/aquafina_500ml.jpg"
+  },
+  {
+    "id": 2,
+    "brand": "Bisleri",
+    "capacity": "1L",
+    "material": "Plastic",
+    "price": 2.0,
+    "weight": "30g",
+    "shelfLife": "12 months",
+    "canHoldHotWater": false,
+    "canHoldColdWater": true,
+    "image": "https://example.com/images/bisleri_1l.jpg"
+  },
+  {
+    "id": 3,
+    "brand": "Evian",
+    "capacity": "750ml",
+    "material": "Glass",
+    "price": 3.0,
+    "weight": "400g",
+    "shelfLife": "24 months",
+    "canHoldHotWater": true,
+    "canHoldColdWater": true,
+    "image": "https://example.com/images/evian_750ml.jpg"
+  },
+  {
+    "id": 4,
+    "brand": "Himalayan",
+    "capacity": "500ml",
+    "material": "Plastic",
+    "price": 1.8,
+    "weight": "20g",
+    "shelfLife": "12 months",
+    "canHoldHotWater": false,
+    "canHoldColdWater": true,
+    "image": "https://example.com/images/himalayan_500ml.jpg"
+  },
+  {
+    "id": 5,
+    "brand": "Nestle Pure Life",
+    "capacity": "1.5L",
+    "material": "Plastic",
+    "price": 2.5,
+    "weight": "40g",
+    "shelfLife": "12 months",
+    "canHoldHotWater": false,
+    "canHoldColdWater": true,
+    "image": "https://example.com/images/nestle_1_5l.jpg"
+  }
+]
